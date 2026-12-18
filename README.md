@@ -31,3 +31,28 @@ adb shell am start -n com.betweenworlds.jiexi/com.epicgames.unreal.GameActivity
 - 文件大小为 726,971,169 字节。SHA-256 为 `b4c98fcf564746f16e884b63b149520569e0e94e0e5815f540ebeda94c4e2818`。
 - Windows PowerShell 校验命令为 `Get-FileHash -Algorithm SHA256 .\VRPico-Android-Shipping-arm64.apk`。
 
+## 下载与模拟器排查
+
+若下载中断，请用浏览器继续下载，或在已有部分文件的目录里用 Windows PowerShell 续传。完成后按上面的 SHA-256 核对文件。
+
+```powershell
+curl.exe -fL -C - -o VRPico-Android-Shipping-arm64.apk https://github.com/ZeyKG/JieXi-Download/releases/download/v1.0/VRPico-Android-Shipping-arm64.apk
+```
+
+**仅适用于 Windows 版 PICO 6.3.1 模拟器。** 若启动后退回桌面，先重新打开游戏。本次测试中，模拟器偶发 `!hasKHRSwapchainExtension` 图形初始化错误。在独立模拟器里临时将 Android 界面渲染器设为 `skiagl`，启动游戏后恢复原设置，已进入「顺时针旋转黑洞」界面。
+
+下面的 PowerShell 命令仅用于遇到该错误、且原值为 `skiavk` 的模拟器。先用 `adb devices` 确认模拟器编号。不要对头显真机运行。
+
+```powershell
+$emu = 'emulator-5554'
+if ($emu -notmatch '^emulator-[0-9]+$') { throw '请确认模拟器编号' }
+$before = adb -s $emu shell getprop debug.hwui.renderer
+if ($before -ne 'skiavk') { throw '原设置不同，请保留原设置' }
+try {
+    adb -s $emu shell setprop debug.hwui.renderer skiagl
+    adb -s $emu shell am start -W -n com.betweenworlds.jiexi/com.epicgames.unreal.GameActivity
+    Start-Sleep -Seconds 16
+} finally {
+    adb -s $emu shell setprop debug.hwui.renderer $before
+}
+```

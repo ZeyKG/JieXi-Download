@@ -1,14 +1,14 @@
-# 界隙 · Between Worlds
+# [⬇ 下载《界隙》1.1 参赛版 APK](https://github.com/ZeyKG/JieXi-Download/releases/download/v1.1/VRPico-Android-Shipping-arm64.apk)
 
-【PICO Space Program 参赛作品】沉浸式内容创作赛道
+**PICO Space Program · 沉浸式内容创作赛道**　｜　PICO 头显 · ARM64 · 715 MB · 免登录
 
-**[下载《界隙》1.0 正式 APK（727 MB）](https://github.com/ZeyKG/JieXi-Download/releases/download/v1.0/VRPico-Android-Shipping-arm64.apk)**　·　[1.0 校验文件](https://github.com/ZeyKG/JieXi-Download/releases/download/v1.0/SHA256SUMS.txt)
+点击上方标题即可下载。安装这一个 APK 即可游玩，无需另下资源包。评审请使用顶部的 **1.1** 原包。
 
-**[直接下载《界隙》1.1 安装包（APK，715 MB）](https://github.com/ZeyKG/JieXi-Download/releases/download/v1.1/VRPico-Android-Shipping-arm64.apk)**　·　[SHA-256 校验文件](https://github.com/ZeyKG/JieXi-Download/releases/download/v1.1/SHA256SUMS.txt)
+[查看 1.1 原始发布记录](https://github.com/ZeyKG/JieXi-Download/releases/tag/v1.1)　·　[下载 SHA-256 校验文件](https://github.com/ZeyKG/JieXi-Download/releases/download/v1.1/SHA256SUMS.txt)
 
-本页提供 Android ARM64 发行包和体验说明。游戏资源已内置，只需安装这一个 APK。GitHub 自动生成的 Source code 压缩包只含本页资料，无法用于安装。
+原包于北京时间 2026 年 12 月 19 日 05:31:59 在 GitHub 公开。此页链接指向当时发布的同一文件。
 
-两个安装包都可免登录下载。查看 Vibe Lab 1.0 时，请选择 1.0 正式包。体验三档画质，请选择 1.1 更新包。
+`SHA-256  4d51fda657bc9d8a21684898e3497e3c1575c99611fd9372f31ae447af7ad183`
 
 ## 1.1 更新内容
 
@@ -69,4 +69,6 @@ try {
 }
 ```
 
-[查看原版 1.0](https://github.com/ZeyKG/JieXi-Download/releases/tag/v1.0)　已安装 1.1 时，系统可能限制降级。请保留存档。
+---
+
+[1.0 历史版本](https://github.com/ZeyKG/JieXi-Download/releases/tag/v1.0)　·　[1.0 APK](https://github.com/ZeyKG/JieXi-Download/releases/download/v1.0/VRPico-Android-Shipping-arm64.apk)　·　[校验文件](https://github.com/ZeyKG/JieXi-Download/releases/download/v1.0/SHA256SUMS.txt)　已安装 1.1 的设备可能限制降级，请保留存档。
